@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-06",
+  "title": "英文字彙字識，3-3填充練習，(Set 06)",
+  "heading": "英文字彙字識，3-3填充練習，(Set 06)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓學到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "t________s",
+      "answer": "tourists",
+      "sentenceBefore": "Every summer, thousands of ",
+      "sentenceAfter": " visit the coastal town to enjoy its night markets and sandy beaches.",
+      "hint": "名詞「觀光客、遊客」，置於 thousands of 之後，須用複數。"
+    },
+    {
+      "id": 2,
+      "clue": "t________r",
+      "answer": "trader",
+      "sentenceBefore": "The spice ",
+      "sentenceAfter": " traveled across seas and deserts to exchange cinnamon and pepper for silk and tea.",
+      "hint": "名詞「商人、貿易商」，spice trader 指香料貿易商。"
+    },
+    {
+      "id": 3,
+      "clue": "t________r",
+      "answer": "translator",
+      "sentenceBefore": "Because the guest speaker only spoke German, an experienced ",
+      "sentenceAfter": " converted her remarks into Mandarin in real time.",
+      "hint": "名詞「翻譯員」，負責將講者的德語即時口譯／翻譯為中文。"
+    },
+    {
+      "id": 4,
+      "clue": "t________r",
+      "answer": "traveler",
+      "sentenceBefore": "A seasoned ",
+      "sentenceAfter": " always keeps copies of their passport and itinerary in a separate bag during international trips.",
+      "hint": "名詞「旅行者、旅客」，國際旅行時隨身攜帶護照與行程影本。"
+    },
+    {
+      "id": 5,
+      "clue": "t________r",
+      "answer": "tutor",
+      "sentenceBefore": "After falling behind in calculus, Leo hired a private ",
+      "sentenceAfter": " to review equations with him twice a week.",
+      "hint": "名詞「家教、指導老師」，private tutor 指一對一私人家庭教師。"
+    },
+    {
+      "id": 6,
+      "clue": "t________s",
+      "answer": "twins",
+      "sentenceBefore": "Even though Maya and Mia are identical ",
+      "sentenceAfter": ", they have noticeably different hobbies and personalities.",
+      "hint": "名詞「雙胞胎」，identical twins 指同卵雙胞胎，因指 Maya 和 Mia 兩人，用複數。"
+    },
+    {
+      "id": 7,
+      "clue": "v________y",
+      "answer": "vacancy",
+      "sentenceBefore": "The boutique hotel had only one ",
+      "sentenceAfter": " left for the long holiday weekend, so we booked the room immediately.",
+      "hint": "名詞「空房；空缺」，旅館僅剩一間空房。"
+    }
+  ]
+}

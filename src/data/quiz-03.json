@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-03",
+  "title": "英文字彙字識，3-3填充練習，(Set 03)",
+  "heading": "英文字彙字識，3-3填充練習，(Set 03)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓學到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "p________r",
+      "answer": "professor",
+      "sentenceBefore": "Dr. Lin is a history ",
+      "sentenceAfter": " at the national university who lectures on modern East Asian diplomacy.",
+      "hint": "名詞「教授」，在大學授課的歷史教授。"
+    },
+    {
+      "id": 2,
+      "clue": "p________t",
+      "answer": "psychologist",
+      "sentenceBefore": "A school ",
+      "sentenceAfter": " helps students manage exam stress, emotional difficulties, and interpersonal conflicts.",
+      "hint": "名詞「心理學家、心理師」，school psychologist 指學校輔導心理師。"
+    },
+    {
+      "id": 3,
+      "clue": "p________r",
+      "answer": "publisher",
+      "sentenceBefore": "After revising her manuscript three times, the author finally signed a contract with a well-known book ",
+      "sentenceAfter": ".",
+      "hint": "名詞「出版商、出版社」，與作者簽約出版書稿。"
+    },
+    {
+      "id": 4,
+      "clue": "r________e",
+      "answer": "refugee",
+      "sentenceBefore": "After fleeing the civil war in his homeland, the ",
+      "sentenceAfter": " applied for shelter and legal protection in a neighboring country.",
+      "hint": "名詞「難民」，指因內戰逃離家園尋求庇護的人。"
+    },
+    {
+      "id": 5,
+      "clue": "r________t",
+      "answer": "represent",
+      "sentenceBefore": "Two top debaters were chosen to ",
+      "sentenceAfter": " our high school at the national English speech competition.",
+      "hint": "動詞「代表」，不定詞 to 之後用原形動詞，指代表學校參加全國比賽。"
+    },
+    {
+      "id": 6,
+      "clue": "r________e",
+      "answer": "representative",
+      "sentenceBefore": "A customer service ",
+      "sentenceAfter": " answered my call politely and helped me replace the damaged laptop.",
+      "hint": "名詞「代表；客服人員」，customer service representative 意為「客服專員」。"
+    },
+    {
+      "id": 7,
+      "clue": "r________r",
+      "answer": "researcher",
+      "sentenceBefore": "As a medical ",
+      "sentenceAfter": ", she spends most of her day in the laboratory testing new treatments for infectious diseases.",
+      "hint": "名詞「研究人員」，在實驗室測試新療法。"
+    }
+  ]
+}

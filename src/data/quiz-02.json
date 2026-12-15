@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-02",
+  "title": "英文字彙字識，3-3填充練習，(Set 02)",
+  "heading": "英文字彙字識，3-3填充練習，(Set 02)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓學到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "p________t",
+      "answer": "pilot",
+      "sentenceBefore": "Before takeoff, the ",
+      "sentenceAfter": " checked all cockpit instruments and communicated with the air traffic control tower.",
+      "hint": "名詞「飛行員、機師」，由 takeoff（起飛）與 cockpit（駕駛艙）可判斷。"
+    },
+    {
+      "id": 2,
+      "clue": "p________r",
+      "answer": "pioneer",
+      "sentenceBefore": "Marie Curie was a ",
+      "sentenceAfter": " in radioactivity research and became the first woman to win a Nobel Prize.",
+      "hint": "名詞「先驅、開拓者」，指居禮夫人在放射性研究的開創地位。"
+    },
+    {
+      "id": 3,
+      "clue": "p________r",
+      "answer": "plumber",
+      "sentenceBefore": "When the kitchen sink began leaking water onto the floor, we called a ",
+      "sentenceAfter": " to fix the broken pipe.",
+      "hint": "名詞「水電工、管子工」，負責修理漏水的水管（broken pipe）。"
+    },
+    {
+      "id": 4,
+      "clue": "p________n",
+      "answer": "politician",
+      "sentenceBefore": "During the televised debate, each ",
+      "sentenceAfter": " explained their plans for improving public transportation and education.",
+      "hint": "名詞「政治人物、政客」，出現在電視辯論會說明公共政策。"
+    },
+    {
+      "id": 5,
+      "clue": "p________r",
+      "answer": "producer",
+      "sentenceBefore": "The film ",
+      "sentenceAfter": " secured funding, hired the director, and oversaw the entire movie project from start to finish.",
+      "hint": "名詞「製片人、製作人」，負責籌資並統籌電影拍攝專案。"
+    },
+    {
+      "id": 6,
+      "clue": "p________n",
+      "answer": "profession",
+      "sentenceBefore": "Teaching is a rewarding ",
+      "sentenceAfter": " that requires patience, strong communication skills, and a passion for learning.",
+      "hint": "名詞「職業、專業」，指需要專業訓練的教學工作。"
+    },
+    {
+      "id": 7,
+      "clue": "p________l",
+      "answer": "professional",
+      "sentenceBefore": "Although he started photography as a weekend hobby, he now works as a ",
+      "sentenceAfter": " photographer for major magazines.",
+      "hint": "形容詞「專業的、職業的」，與前文 hobby（業餘嗜好）形成對比，修飾名詞 photographer。"
+    }
+  ]
+}

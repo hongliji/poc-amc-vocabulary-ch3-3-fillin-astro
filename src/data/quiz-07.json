@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-07",
+  "title": "英文字彙字識，3-3填充練習，(Set 07)",
+  "heading": "英文字彙字識，3-3填充練習，(Set 07)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓學到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "v________n",
+      "answer": "vegetarian",
+      "sentenceBefore": "Because Ken is a strict ",
+      "sentenceAfter": ", he never eats meat, poultry, or seafood, choosing tofu and vegetables instead.",
+      "hint": "名詞「素食者」，不吃肉類與海鮮，只吃豆腐與蔬菜。"
+    },
+    {
+      "id": 2,
+      "clue": "v________m",
+      "answer": "victim",
+      "sentenceBefore": "Police officers interviewed the ",
+      "sentenceAfter": " of the online scam to trace where the stolen money had been transferred.",
+      "hint": "名詞「受害者」，網路詐騙案的受害人。"
+    },
+    {
+      "id": 3,
+      "clue": "v________r",
+      "answer": "volunteer",
+      "sentenceBefore": "Every Saturday morning, she works as a ",
+      "sentenceAfter": " at the animal shelter, walking dogs and cleaning cages.",
+      "hint": "名詞「志工、義工」，週末在動物收容所無償服務。"
+    },
+    {
+      "id": 4,
+      "clue": "v________r",
+      "answer": "voter",
+      "sentenceBefore": "Every eligible ",
+      "sentenceAfter": " is encouraged to cast a ballot in the upcoming local election.",
+      "hint": "名詞「選民、投票人」，具備資格在選舉中投票的人。"
+    },
+    {
+      "id": 5,
+      "clue": "w________h",
+      "answer": "witch",
+      "sentenceBefore": "In classic European fairy tales, a wicked ",
+      "sentenceAfter": " often brews magic potions in a dark forest cottage.",
+      "hint": "名詞「女巫」，童話故事中在森林小屋熬煮魔藥的女巫。"
+    },
+    {
+      "id": 6,
+      "clue": "w________d",
+      "answer": "wizard",
+      "sentenceBefore": "In the fantasy novel, the young ",
+      "sentenceAfter": " waved his wooden wand and cast a spell to light up the dark cave.",
+      "hint": "名詞「男巫、巫師」，奇幻小說中揮舞魔杖施法的巫師。"
+    },
+    {
+      "id": 7,
+      "clue": "y________r",
+      "answer": "youngster",
+      "sentenceBefore": "Programs at the community center offer sports and coding classes to keep every ",
+      "sentenceAfter": " active after school.",
+      "hint": "名詞「青少年、年輕人」，置於 every 之後，用單數。"
+    }
+  ]
+}

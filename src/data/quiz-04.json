@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-04",
+  "title": "英文字彙字識，3-3填充練習，(Set 04)",
+  "heading": "英文字彙字識，3-3填充練習，(Set 04)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓學到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "r________r",
+      "answer": "robber",
+      "sentenceBefore": "Security cameras outside the jewelry store captured clear footage of the masked ",
+      "sentenceAfter": " fleeing on a scooter.",
+      "hint": "名詞「搶匪、強盜」，指搶劫珠寶店後逃逸的蒙面歹徒。"
+    },
+    {
+      "id": 2,
+      "clue": "s________r",
+      "answer": "scholar",
+      "sentenceBefore": "The famous literary ",
+      "sentenceAfter": " spent twenty years translating classic poetry and writing critical essays.",
+      "hint": "名詞「學者」，指從事經典文學翻譯與評論的學者。"
+    },
+    {
+      "id": 3,
+      "clue": "s________t",
+      "answer": "scientist",
+      "sentenceBefore": "Every ",
+      "sentenceAfter": " must record experimental data accurately so other teams can verify the results.",
+      "hint": "名詞「科學家」，記錄實驗數據以供驗證。"
+    },
+    {
+      "id": 4,
+      "clue": "s________t",
+      "answer": "scout",
+      "sentenceBefore": "A talent ",
+      "sentenceAfter": " from a professional baseball team watched the high school championship game to look for promising players.",
+      "hint": "名詞「星探；球探」，talent scout 指發掘運動或演藝新秀的球探／星探。"
+    },
+    {
+      "id": 5,
+      "clue": "s________r",
+      "answer": "senior",
+      "sentenceBefore": "As a high school ",
+      "sentenceAfter": ", Kevin is busy preparing his college applications before graduation this June.",
+      "hint": "名詞「（高中或大學）畢業班學生、四年級生」，準備六月畢業與申請大學。"
+    },
+    {
+      "id": 6,
+      "clue": "s________s",
+      "answer": "settlers",
+      "sentenceBefore": "Early ",
+      "sentenceAfter": " built wooden cabins near the river valley where they could farm and raise livestock.",
+      "hint": "名詞「拓荒者、定居者」，由 Early 修飾並作主詞，指早期開墾定居的人們，用複數較自然。"
+    },
+    {
+      "id": 7,
+      "clue": "s________d",
+      "answer": "shepherd",
+      "sentenceBefore": "Every evening before sunset, the ",
+      "sentenceAfter": " guided his flock of sheep back down the grassy hillside.",
+      "hint": "名詞「牧羊人」，負責放牧羊群（flock of sheep）。"
+    }
+  ]
+}

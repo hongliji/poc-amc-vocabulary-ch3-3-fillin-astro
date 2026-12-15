@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-05",
+  "title": "英文字彙字識，3-3填充練習，(Set 05)",
+  "heading": "英文字彙字識，3-3填充練習，(Set 05)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓學到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "s________e",
+      "answer": "slave",
+      "sentenceBefore": "In ancient empires, a ",
+      "sentenceAfter": " had no personal freedom and was forced to work without pay.",
+      "hint": "名詞「奴隸」，沒有人身自由且被迫無償勞動的人。"
+    },
+    {
+      "id": 2,
+      "clue": "s________y",
+      "answer": "spy",
+      "sentenceBefore": "During the war, the secret ",
+      "sentenceAfter": " gathered classified military information while posing as an ordinary merchant.",
+      "hint": "名詞「間諜」，偽裝成普通商人蒐集機密軍情。"
+    },
+    {
+      "id": 3,
+      "clue": "s________n",
+      "answer": "surgeon",
+      "sentenceBefore": "The skilled heart ",
+      "sentenceAfter": " performed a six-hour operation to repair the patient's damaged valve.",
+      "hint": "名詞「外科醫師」，heart surgeon 指心臟外科醫師，負責動手術。"
+    },
+    {
+      "id": 4,
+      "clue": "s________r",
+      "answer": "survivor",
+      "sentenceBefore": "Rescue workers cheered when they found a ",
+      "sentenceAfter": " trapped beneath the collapsed building three days after the earthquake.",
+      "hint": "名詞「生還者、倖存者」，地震三天後在瓦礫下被救出的生還者。"
+    },
+    {
+      "id": 5,
+      "clue": "t________r",
+      "answer": "tailor",
+      "sentenceBefore": "I took my new suit jacket to an experienced ",
+      "sentenceAfter": " to have the sleeves shortened for a better fit.",
+      "hint": "名詞「裁縫師」，負責修改西裝袖長。"
+    },
+    {
+      "id": 6,
+      "clue": "t________n",
+      "answer": "technician",
+      "sentenceBefore": "When the lab computer network crashed, an IT ",
+      "sentenceAfter": " arrived within ten minutes to replace the faulty router.",
+      "hint": "名詞「技師、技術人員」，IT technician 指資訊技術人員。"
+    },
+    {
+      "id": 7,
+      "clue": "t________e",
+      "answer": "teenage",
+      "sentenceBefore": "Many ",
+      "sentenceAfter": " students balance schoolwork with part-time jobs, club activities, and sports teams.",
+      "hint": "形容詞「青少年的、十幾歲的」，修飾後方名詞 students。"
+    }
+  ]
+}

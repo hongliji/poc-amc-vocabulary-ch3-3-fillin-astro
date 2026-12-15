@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-01",
+  "title": "英文字彙字識，3-3填充練習，(Set 01)",
+  "heading": "英文字彙字識，3-3填充練習，(Set 01)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓學到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "p________r",
+      "answer": "passenger",
+      "sentenceBefore": "Every ",
+      "sentenceAfter": " on the high-speed train must fasten their seat belt or remain seated until the train comes to a complete stop.",
+      "hint": "名詞「乘客、旅客」，置於形容詞 Every 之後，作主詞。"
+    },
+    {
+      "id": 2,
+      "clue": "p________s",
+      "answer": "peers",
+      "sentenceBefore": "Teenagers are often influenced by their ",
+      "sentenceAfter": " when choosing music, clothes, and weekend activities.",
+      "hint": "名詞「同儕、同齡人」，受所有格 their 修飾，語意上通常用複數。"
+    },
+    {
+      "id": 3,
+      "clue": "p________r",
+      "answer": "peer",
+      "sentenceBefore": "She had to ",
+      "sentenceAfter": " closely through the foggy car window to read the street sign in the dark.",
+      "hint": "不及物動詞「凝視、仔細看」，助動詞 had to 之後接原形動詞，常搭配介系詞 through 或 at。"
+    },
+    {
+      "id": 4,
+      "clue": "p________r",
+      "answer": "philosopher",
+      "sentenceBefore": "The ancient Greek ",
+      "sentenceAfter": " Socrates encouraged his students to question everyday assumptions through dialogue.",
+      "hint": "名詞「哲學家」，指古希臘哲學家蘇格拉底（Socrates）。"
+    },
+    {
+      "id": 5,
+      "clue": "p________r",
+      "answer": "photographer",
+      "sentenceBefore": "A wildlife ",
+      "sentenceAfter": " waited silently for hours in the forest to capture a clear shot of the rare owl.",
+      "hint": "名詞「攝影師」，後方有 capture a clear shot（拍下清晰照片）作為線索。"
+    },
+    {
+      "id": 6,
+      "clue": "p________n",
+      "answer": "physician",
+      "sentenceBefore": "If the fever lasts more than three days, you should consult a qualified ",
+      "sentenceAfter": " for a proper diagnosis.",
+      "hint": "名詞「內科醫師、醫生」，與 diagnosis（診斷）搭配。"
+    },
+    {
+      "id": 7,
+      "clue": "p________t",
+      "answer": "physicist",
+      "sentenceBefore": "Albert Einstein was a brilliant ",
+      "sentenceAfter": " whose theory of relativity changed our understanding of space and time.",
+      "hint": "名詞「物理學家」，指提出相對論的愛因斯坦。"
+    }
+  ]
+}
